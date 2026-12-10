@@ -1,0 +1,3 @@
+[workspace]
+members = ["prototyping", "app/src-tauri"]
+resolver = "3"
